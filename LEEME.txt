@@ -1,0 +1,10 @@
+REGALO PARA FLOR DEYSI 🌷
+
+1. Extrae todo el ZIP a una carpeta.
+2. Coloca tus fotos en esa misma carpeta: foto1.jpg, foto2.jpg, etc. (hasta 6). También admite PNG, JPEG y WEBP.
+3. Abre Flor_Deysi.html con Chrome.
+4. Cada pantalla aparece solamente al pulsar su botón de continuar. En la carta, ábrela primero.
+5. El botón No se mueve cinco veces; el sexto toque acepta la respuesta.
+6. Para la música de YouTube se necesita internet.
+
+No se incluyen fotos personales. Todo el CSS y JavaScript está dentro del HTML.
